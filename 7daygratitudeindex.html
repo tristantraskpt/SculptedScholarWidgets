@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sculpted Scholars — Wellness Widgets</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --green: #1D9E75;
+    --green-light: #E1F5EE;
+    --green-dark: #085041;
+    --text: #1a1a18;
+    --text-muted: #6b6b67;
+    --bg: #f8f8f6;
+    --card-bg: #ffffff;
+    --border: rgba(0,0,0,0.10);
+    --radius: 12px;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --text: #f0efea;
+      --text-muted: #a0a09a;
+      --bg: #1a1a18;
+      --card-bg: #242422;
+      --border: rgba(255,255,255,0.10);
+      --green-light: #04342C;
+    }
+  }
+
+  body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    padding: 2.5rem 1.25rem;
+  }
+
+  .wrap { max-width: 640px; margin: 0 auto; }
+
+  header { text-align: center; margin-bottom: 2.5rem; }
+
+  .logo {
+    width: 52px; height: 52px;
+    background: var(--green);
+    border-radius: 14px;
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 1rem;
+  }
+
+  .logo svg { width: 28px; height: 28px; fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+  header h1 { font-size: 22px; font-weight: 600; color: var(--text); margin-bottom: 6px; }
+  header p { font-size: 14px; color: var(--text-muted); line-height: 1.6; }
+
+  .section-label {
+    font-size: 11px; font-weight: 600;
+    letter-spacing: 0.07em; text-transform: uppercase;
+    color: var(--green); margin-bottom: 12px;
+  }
+
+  .grid { display: flex; flex-direction: column; gap: 10px; margin-bottom: 2rem; }
+
+  .card {
+    background: var(--card-bg);
+    border: 0.5px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1rem 1.25rem;
+    display: flex; align-items: center; gap: 14px;
+    text-decoration: none;
+    color: inherit;
+    transition: border-color 0.15s;
+  }
+
+  .card:hover { border-color: var(--green); }
+
+  .card-icon {
+    width: 40px; height: 40px; border-radius: 10px;
+    background: var(--green-light);
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .card-icon svg { width: 20px; height: 20px; fill: none; stroke: var(--green); stroke-width: 2; stroke-linecap: round; }
+
+  .card-text { flex: 1; }
+  .card-title { font-size: 14px; font-weight: 600; color: var(--text); margin-bottom: 2px; }
+  .card-desc { font-size: 12px; color: var(--text-muted); line-height: 1.5; }
+
+  .card-arrow { font-size: 16px; color: var(--text-muted); }
+
+  .coming-soon { opacity: 0.45; pointer-events: none; }
+  .badge {
+    font-size: 10px; font-weight: 600; padding: 2px 7px;
+    border-radius: 999px; margin-left: 8px;
+    background: var(--green-light); color: var(--green-dark);
+    vertical-align: middle;
+  }
+
+  footer {
+    text-align: center;
+    font-size: 12px; color: var(--text-muted);
+    margin-top: 1rem; padding-top: 1.5rem;
+    border-top: 0.5px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="logo">
+      <svg viewBox="0 0 28 28">
+        <path d="M14 4 L14 24M7 10 L14 4 L21 10M7 18 L14 24 L21 18"/>
+      </svg>
+    </div>
+    <h1>Sculpted Scholars</h1>
+    <p>Wellness widgets for your Notion workspace &amp; app.</p>
+  </header>
+
+  <div class="section-label">Mindset &amp; wellness</div>
+  <div class="grid">
+
+    <a class="card" href="7_day_gratitude_template.html">
+      <div class="card-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 21C12 21 3 13.5 3 8a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 5.5-9 13-9 13z"/></svg>
+      </div>
+      <div class="card-text">
+        <div class="card-title">7 Day Gratitude Journal</div>
+        <div class="card-desc">Daily prompts, affirmations &amp; challenges across 7 themed days.</div>
+      </div>
+      <div class="card-arrow">›</div>
+    </a>
+
+    <a class="card" href="seasonal_nutrition_booklet.html">
+      <div class="card-icon">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+      </div>
+      <div class="card-text">
+        <div class="card-title">Seasonal Nutrition Booklet</div>
+        <div class="card-desc">Interactive seasonal food guides, macros &amp; recipes for peak performance.</div>
+      </div>
+      <div class="card-arrow">›</div>
+    </a>
+
+  </div>
+
+  <div class="section-label">Coming soon</div>
+  <div class="grid">
+
+    <div class="card coming-soon">
+      <div class="card-icon">
+        <svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+      </div>
+      <div class="card-text">
+        <div class="card-title">Habit Tracker <span class="badge">Soon</span></div>
+        <div class="card-desc">Weekly wellness habit builder with streaks and progress.</div>
+      </div>
+      <div class="card-arrow">›</div>
+    </div>
+
+    <div class="card coming-soon">
+      <div class="card-icon">
+        <svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+      </div>
+      <div class="card-text">
+        <div class="card-title">Workout Log <span class="badge">Soon</span></div>
+        <div class="card-desc">Log sets, reps &amp; personal records with visual progress.</div>
+      </div>
+      <div class="card-arrow">›</div>
+    </div>
+
+    <div class="card coming-soon">
+      <div class="card-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
+      </div>
+      <div class="card-text">
+        <div class="card-title">Macro Calculator <span class="badge">Soon</span></div>
+        <div class="card-desc">Personalised daily calorie and macro targets by goal.</div>
+      </div>
+      <div class="card-arrow">›</div>
+    </div>
+
+  </div>
+
+  <footer>Sculpted Scholars &mdash; Notion Wellness Widgets</footer>
+
+</div>
+</body>
+</html>
